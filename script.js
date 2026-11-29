@@ -259,11 +259,10 @@
 
         var words = [
             'Frontend Development',
-            'SEO Optimization',
-            'Responsive Websites',
-            'Full Stack Development',
-            'Technical SEO & Core Web Vitals',
-            '@asadokz18'
+            'Search Engine Optimization',
+            'Responsive Web Design',
+            'MERN Stack Applications',
+            'Technical SEO & Speed'
         ];
         var wordIndex = 0;                    // which word we are on
         var charCount = words[0].length;      // how many letters are showing

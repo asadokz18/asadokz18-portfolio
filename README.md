@@ -4,73 +4,178 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Font Awesome](https://img.shields.io/badge/Font_Awesome_6-528DD7?style=flat&logo=fontawesome&logoColor=white)](https://fontawesome.com)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)](https://asadokz18-portfolio.vercel.app/)
 
-A **fully responsive personal portfolio website** for **Asad Ullah**, a Computer Science graduate (BS Computer Science 2022–2026), Web Developer, and SEO Specialist. It showcases his services, skills, development journey, projects, handwritten study notes, resume, and contact details.
+A **modern, high-performance personal portfolio** for **Asad Ullah** — Computer Science graduate (BS CS 2022–2026, 3.43 CGPA), Web Developer, and SEO Specialist based in Rawalpindi, Pakistan. 
 
-Built **entirely with HTML5, CSS3, and Vanilla JavaScript** — no frameworks, no CSS libraries, no build tools. The only external dependency is **Font Awesome 6**, loaded from a CDN.
+It highlights real client projects, full-stack applications, development journey, specialized web and SEO services, 10 downloadable study guides, and direct contact channels.
+
+Built **entirely with semantic HTML5, modern CSS3, and Vanilla JavaScript** — zero build tools, zero external CSS frameworks, and lightweight performance.
+
+🌐 **Live Demo:** [asadokz18-portfolio.vercel.app](https://asadokz18-portfolio.vercel.app/)
 
 ---
 
 ## 🛠️ Technologies Used
 
-| Layer | Technology |
+| Layer | Technology & Techniques |
 | --- | --- |
-| Structure | HTML5 (semantic elements) |
-| Styling | CSS3 — Flexbox, Grid, media queries, CSS custom properties |
-| Logic | Vanilla JavaScript (single IIFE, no globals) |
-| Icons | Font Awesome 6 (CDN) |
+| **Structure** | Semantic HTML5, accessible landmarks, Open Graph & Twitter Cards |
+| **Styling** | Modern CSS3 (CSS Custom Properties, Flexbox, CSS Grid, 3D transforms, glassmorphism) |
+| **Canvas & 3D** | HTML5 Canvas interactive network graph, CSS 3D perspective, requestAnimationFrame lerp physics |
+| **Logic** | Vanilla JavaScript (single strict IIFE, clean modular event handling, no globals) |
+| **Icons & Media** | Font Awesome 6 (CDN), optimized WebP/PNG assets, dedicated WhatsApp/Meta social cards |
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
-### Navigation & Layout
-- Sticky header with active-section highlighting via `IntersectionObserver`
-- Smooth scrolling (CSS `scroll-behavior: smooth`)
-- Mobile hamburger menu with animated bars
-- Back-to-top button (appears after scrolling past the hero)
-- Skip-to-content link for keyboard users
+### 1. Interactive 3D Hero Experience
+- **Multi-Axis 3D Floating Orbit:** Continuous, gentle 3D oscillation (`rotateX`, `rotateY`, `rotateZ`) giving the profile card physical presence.
+- **Physics-Based Cursor Tilt:** Smooth `requestAnimationFrame` linear interpolation (lerp) tracking cursor movement with realistic inertia and snap-back.
+- **Z-Axis Parallax Depth:** Floating badges (*Web Developer* and *SEO Specialist*) pushed forward in 3D (`translateZ(55px)`), creating an authentic spatial separation over the portrait.
+- **Dynamic Specular Glare:** Real-time glass sheen reflection that follows mouse coordinates across the card surface.
+- **Interactive Ground Shadow:** Contracts, expands, and shifts counter-angle in sync with 3D levitation.
 
-### Theme
-- Dark / Light mode toggle
-- Follows the visitor's OS preference (`prefers-color-scheme`) on first visit
-- Choice persisted in `localStorage` — remembered on return visits
-- Applied before first paint via an inline script to prevent a flash of the wrong theme
+### 2. Interactive Web & SEO Network Graph
+- Custom HTML5 `<canvas>` rendering interconnected nodes representing hyperlinks, crawling paths, and web indexing.
+- Mouse gravitational attraction and interactive connection lines.
+- Theme-aware palette (light and dark mode).
+- Auto-pauses with `IntersectionObserver` when off-screen for 0% CPU impact.
 
-### Hero Section
-- Profile photo, tagline, and intro paragraph
-- Typing / deleting effect cycling through role keywords (`initTypingEffect()` in `script.js`)
-- Call-to-action buttons: **View My Work**, **Download CV**, **Contact Me**
-- Social links (LinkedIn, GitHub, Facebook, Instagram)
+### 3. Comprehensive Services
+Six dedicated service offerings focused on client value:
+1. **Web Design & Development** — Custom, mobile-first responsive sites with clean semantic architecture.
+2. **Search Engine Optimization (SEO)** — On-page structure, metadata, content hierarchy, and organic ranking strategy.
+3. **Technical SEO & Core Web Vitals** — Speed diagnostics, LCP/INP/CLS tuning, JSON-LD schema markup, and crawlability.
+4. **Keyword Strategy & Analytics** — Search volume, competitor gap analysis, and Google Search Console / GA4 setup.
+5. **Full-Stack & API Development** — RESTful APIs and database solutions using Node.js, Express, MongoDB, and MySQL.
+6. **Website Audits & Optimization** — Detailed diagnostics identifying mobile bottlenecks, broken links, and speed issues.
 
-### Sections
-- **About** — short biography and four quick-fact info cards (Education, Certifications, Focus, Location)
-- **Services** — 6 dedicated service offerings across Web Development, On-Page & Off-Page SEO, Technical SEO & Core Web Vitals, Keyword Research, Full-Stack & APIs, and Website Audits
-- **Skills** — split into *Current Skills* (Front-End, SEO & Optimization, Python & Algorithms, Databases, Tools) and *Currently Learning* (Node.js, Express, MongoDB Aggregation, React, React Native)
-- **Development Journey** — vertical 6-module timeline mapping learning from Web Design to SEO, Backend, and Mobile
-- **Projects** — responsive grid with lazy-loaded images and category filtering
-- **Resume** — one-click Download CV and View CV (PDF)
-- **Contact** — client-side validated form with mailto, direct WhatsApp link, and social profiles
+### 4. Categorized Projects Showcase
+- 8 featured applications spanning client sites, hackathon solutions, full-stack systems, and front-end builds.
+- Interactive category filter bar: **All · JavaScript · MERN Stack · React Native · PHP, SQL · HTML & CSS**.
+- **Show More Projects** toggle for clean, uncluttered browsing.
 
-### Projects Grid
-- 3 columns on desktop · 2 on tablet · 1 on mobile
-- **Show More Projects** button appears automatically when more than 6 cards are present
-- Category filter bar: **All · JavaScript · MERN Stack · React Native · PHP, SQL · HTML & CSS**
-- Empty-state message when a filter has no matching projects
+### 5. Dedicated Notes & Resources Page (`notes.html`)
+- 10 curated computer science and web development PDF study guides.
+- In-browser instant PDF modal viewer (`<dialog>` with fallback).
+- Live keyword search and category filtering with instant counter feedback.
+- Free direct downloads optimized for offline study.
 
-### Notes Page (`notes.html`)
-- Dedicated page with its own `notes.css` and `notes.js`
-- 10 comprehensive study guides including newly added **SEO Master Notes**
-- Instant PDF preview in a modal (no page reload)
-- Live search across note titles and topics
-- Category filtering with live counts
-- Direct PDF download buttons
+### 6. Accessibility & Theme System
+- Instant Dark / Light mode toggle with `localStorage` persistence and anti-FOUC inline script.
+- Full support for `prefers-reduced-motion` (cleanly disables canvas and 3D continuous animations).
+- Optimized Open Graph social preview banners (under 120 KB) ensuring crisp card previews on WhatsApp, LinkedIn, X, and Facebook.
 
-### Accessibility & SEO
-- ARIA labels, roles, and `aria-live` regions throughout
-- Keyboard-navigable modal (focus trap, Escape to close)
-- Visible focus states and `prefers-reduced-motion` support
-- `<title>`, `<meta description>`, Open Graph tags, and `theme-color`
+---
+
+## 🗂️ Featured Projects
+
+| # | Project | Stack | Category | Live Demo |
+|---|---|---|---|---|
+| 1 | **Muhammad Tariq** *(Client Project)* | React, Node.js, Express, MongoDB | MERN Stack | [muhdtariqramzan.com](https://muhdtariqramzan.com/) |
+| 2 | **Hackathon SMIT** *(24h Hackathon)* | React, Node.js, Express, MongoDB | MERN Stack | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/) |
+| 3 | **FATA University Hostel System** | React, Node.js, Express, MongoDB | MERN Stack | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/) |
+| 4 | **Hostel Management System** *(Final Year Project)* | PHP, MySQL, JavaScript, CSS3 | PHP, SQL | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
+| 5 | **Practice Portfolio** | HTML5, CSS3, Vanilla JavaScript | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/) |
+| 6 | **Amazon Home Page Clone** | HTML5, CSS3, JavaScript | HTML/CSS | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/) |
+| 7 | **CSS Transform Practice** | HTML5, CSS3 (3D Transforms) | HTML/CSS | [transform-practice.vercel.app](https://transform-practice.vercel.app/) |
+| 8 | **HTML & CSS Practice** | HTML5, CSS3 (Flexbox/Grid) | HTML/CSS | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/) |
+
+### 4. Categorized Projects Showcase
+
+- 8 featured applications spanning client sites, hackathon solutions, full-stack systems, and front-end builds.
+- Interactive category filter bar: **All · JavaScript · MERN Stack · React Native · PHP, SQL · HTML & CSS**.
+- **Show More Projects** toggle for clean, uncluttered browsing.
+
+### 5. Dedicated Notes & Resources Page (`notes.html`)
+
+- 10 curated computer science and web development PDF study guides.
+- In-browser instant PDF modal viewer (`<dialog>` with fallback).
+- Live keyword search and category filtering with instant counter feedback.
+- Free direct downloads optimized for offline study.
+
+### 6. Accessibility & Theme System
+
+- Instant Dark / Light mode toggle with `localStorage` persistence and anti-FOUC inline script.
+- Full support for `prefers-reduced-motion` (cleanly disables canvas and 3D continuous animations).
+- Optimized Open Graph social preview banners (under 120 KB) ensuring crisp card previews on WhatsApp, LinkedIn, X, and Facebook.
+
+---
+
+## 🗺️ Development Journey
+
+| Milestone | Stage | Key Focus Areas | Status |
+|---|---|---|---|
+| **1** | **Web Foundations & Layout** | Semantic HTML5, CSS3 Flexbox & Grid, media queries, accessibility | ✅ Mastered |
+| **2** | **JavaScript & DOM Engineering** | Modern ES6+, asynchronous programming, event handling, DOM logic | ✅ Mastered |
+| **3** | **Modern React Architecture** | Reusable component systems, state management hooks, SPA routing | ✅ Mastered |
+| **4** | **Search Engine Optimization** | On-page, off-page, technical SEO, Core Web Vitals, keyword strategy | ✅ Mastered |
+| **5** | **Back-End & Scalable APIs** | Server-side development with Node.js, Express, MongoDB, PostgreSQL | 🎯 In Progress |
+| **6** | **Cross-Platform Mobile Apps** | React Native mobile application engineering (SMIT training) | 🎯 In Progress |
+
+---
+
+## 📚 Study Notes (`notes.html`)
+
+| # | Topic | Format | File Size |
+|---|---|---|---|
+| 1 | **Web Development Basics & Concepts** | PDF | 2.0 MB |
+| 2 | **HTML5 & Semantic Web Notes** | PDF | 1.8 MB |
+| 3 | **CSS3, Flexbox & Responsive Design** | PDF | 2.1 MB |
+| 4 | **JavaScript & ES6+ Fundamentals** | PDF | 2.2 MB |
+| 5 | **Git & GitHub Essentials** | PDF | 1.6 MB |
+| 6 | **ReactJS Component Architecture** | PDF | 2.3 MB |
+| 7 | **NodeJS Backend Fundamentals** | PDF | 2.2 MB |
+| 8 | **ExpressJS REST API Guide** | PDF | 2.6 MB |
+| 9 | **MongoDB & NoSQL Database Guide** | PDF | 2.0 MB |
+| 10 | **Search Engine Optimization (SEO) Master Notes** | PDF | 320 KB |
+
+---
+
+## 🗂️ Featured Projects
+
+| #   | Project                                             | Stack                            | Category             | Live Demo                                                                        |
+| --- | --------------------------------------------------- | -------------------------------- | -------------------- | -------------------------------------------------------------------------------- |
+| 1   | **Muhammad Tariq** _(Client Project)_               | React, Node.js, Express, MongoDB | MERN Stack           | [muhdtariqramzan.com](https://muhdtariqramzan.com/)                              |
+| 2   | **Hackathon SMIT** _(24h Hackathon)_                | React, Node.js, Express, MongoDB | MERN Stack           | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/)   |
+| 3   | **FATA University Hostel System**                   | React, Node.js, Express, MongoDB | MERN Stack           | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/)                |
+| 4   | **Hostel Management System** _(Final Year Project)_ | PHP, MySQL, JavaScript, CSS3     | PHP, SQL             | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
+| 5   | **Practice Portfolio**                              | HTML5, CSS3, Vanilla JavaScript  | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/)            |
+| 6   | **Amazon Home Page Clone**                          | HTML5, CSS3, JavaScript          | HTML/CSS             | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/)  |
+| 7   | **CSS Transform Practice**                          | HTML5, CSS3 (3D Transforms)      | HTML/CSS             | [transform-practice.vercel.app](https://transform-practice.vercel.app/)          |
+| 8   | **HTML & CSS Practice**                             | HTML5, CSS3 (Flexbox/Grid)       | HTML/CSS             | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/)            |
+
+---
+
+## 🗺️ Development Journey
+
+| Milestone | Stage                            | Key Focus Areas                                                     | Status         |
+| --------- | -------------------------------- | ------------------------------------------------------------------- | -------------- |
+| **1**     | **Web Foundations & Layout**     | Semantic HTML5, CSS3 Flexbox & Grid, media queries, accessibility   | ✅ Mastered    |
+| **2**     | **JavaScript & DOM Engineering** | Modern ES6+, asynchronous programming, event handling, DOM logic    | ✅ Mastered    |
+| **3**     | **Modern React Architecture**    | Reusable component systems, state management hooks, SPA routing     | ✅ Mastered    |
+| **4**     | **Search Engine Optimization**   | On-page, off-page, technical SEO, Core Web Vitals, keyword strategy | ✅ Mastered    |
+| **5**     | **Back-End & Scalable APIs**     | Server-side development with Node.js, Express, MongoDB, PostgreSQL  | 🎯 In Progress |
+| **6**     | **Cross-Platform Mobile Apps**   | React Native mobile application engineering (SMIT training)         | 🎯 In Progress |
+
+---
+
+## 📚 Study Notes (`notes.html`)
+
+| #   | Topic                                             | Format | File Size |
+| --- | ------------------------------------------------- | ------ | --------- |
+| 1   | **Web Development Basics & Concepts**             | PDF    | 2.0 MB    |
+| 2   | **HTML5 & Semantic Web Notes**                    | PDF    | 1.8 MB    |
+| 3   | **CSS3, Flexbox & Responsive Design**             | PDF    | 2.1 MB    |
+| 4   | **JavaScript & ES6+ Fundamentals**                | PDF    | 2.2 MB    |
+| 5   | **Git & GitHub Essentials**                       | PDF    | 1.6 MB    |
+| 6   | **ReactJS Component Architecture**                | PDF    | 2.3 MB    |
+| 7   | **NodeJS Backend Fundamentals**                   | PDF    | 2.2 MB    |
+| 8   | **ExpressJS REST API Guide**                      | PDF    | 2.6 MB    |
+| 9   | **MongoDB & NoSQL Database Guide**                | PDF    | 2.0 MB    |
+| 10  | **Search Engine Optimization (SEO) Master Notes** | PDF    | 320 KB    |
 
 ---
 
@@ -79,30 +184,32 @@ Built **entirely with HTML5, CSS3, and Vanilla JavaScript** — no frameworks, n
 ```text
 asadokz18-portfolio/
 │
-├── index.html          ← Main portfolio page
-├── style.css           ← All styles for index.html
-├── contact.css         ← Styles for contact section
-├── script.js           ← All JS for index.html (single IIFE, no globals)
-├── contact.js          ← Contact form logic
+├── index.html                   ← Main portfolio landing page
+├── style.css                    ← Complete styles for index.html (Design system, 3D, themes)
+├── contact.css                  ← Dedicated contact section styling
+├── script.js                    ← Interactivity (Canvas graph, 3D physics tilt, filter, themes)
+├── contact.js                   ← Contact form verification logic
 │
-├── notes.html          ← Dedicated study-notes page (10 study guides)
-├── notes.css           ← Styles for notes.html
-├── notes.js            ← Logic for notes.html
+├── notes.html                   ← Dedicated study notes & guides hub
+├── notes.css                    ← Styles for notes.html
+├── notes.js                     ← Notes search, filtering, and modal viewer logic
 │
-├── README.md
+├── README.md                    ← Project documentation
 │
 └── assets/
     ├── images/
-    │   ├── profile.png
-    │   ├── logo.svg
-    │   ├── hostel-management.png
-    │   ├── amazon-clone.png
-    │   ├── html-css-practice.png
-    │   ├── asadokz-practice-portfolio.png
-    │   ├── css-transform.png
-    │   ├── FATA_University_Hostel.png
+    │   ├── profile.png          ← High-res profile portrait
+    │   ├── og-preview.jpg       ← 1200x630 optimized Open Graph social card (< 120 KB)
+    │   ├── og-profile.jpg       ← 600x600 square social thumbnail (< 50 KB)
+    │   ├── logo.svg             ← Custom vector brand mark
+    │   ├── muhammad-tariq.png
     │   ├── hackathon_smit.jpeg
-    │   └── muhammad-tariq.png
+    │   ├── FATA_University_Hostel.png
+    │   ├── hostel-management.png
+    │   ├── asadokz-practice-portfolio.png
+    │   ├── amazon-clone.png
+    │   ├── css-transform.png
+    │   └── html-css-practice.png
     │
     ├── notes/
     │   ├── HTML-Notes.pdf
@@ -122,87 +229,32 @@ asadokz18-portfolio/
 
 ---
 
-## ▶️ How to Run Locally
+## ▶️ Running Locally
 
-1. **Clone or download** the repository.
-2. Open the project folder.
-3. Double-click `index.html` (or open it in Chrome, Edge, Firefox, or Safari).
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/asadokz18/asadokz18-portfolio.git
+   cd asadokz18-portfolio
+   ```
+2. **Open in browser:**
+   - Double-click `index.html`, or
+   - Use VS Code Live Server, or
+   - Run a quick local server: `npx serve .`
 
-No installation, no server, and no build step required.
-An internet connection is needed only to load the Font Awesome icons from the CDN.
-
----
-
-## ✏️ How to Customize
-
-| What to change | Where |
-| --- | --- |
-| Name, intro text, About bio | `index.html` — Hero and About sections |
-| Color palette (light & dark) | `style.css` — section **1. COLORS** at the top (CSS custom properties) |
-| Skills chips | `index.html` — Skills section (`<ul class="chips">` lists) |
-| Journey modules | `index.html` — Development Journey `<ol class="timeline">` |
-| Add a project | Copy a `<article class="project-card">` block in `index.html`, set `data-category` to one or more of: `javascript`, `mern`, `react-native`, `php-sql`, `html-css` |
-| Notes PDFs | Replace / add PDFs in `assets/notes/`, then update cards in `notes.html` and the notes preview in `index.html` |
-| CV file | Replace `assets/cv/Asad_Ullah_Resume.pdf` (keep the same filename) |
-| Profile photo & logo | Replace `assets/images/profile.png` and `assets/images/logo.svg` |
-| Contact email | `CONTACT_EMAIL` constant at the top of `script.js`, and the `mailto:` link in `index.html` |
-| Typing effect words | `words` array inside `initTypingEffect()` in `script.js` |
-| Icons | Browse [fontawesome.com/icons](https://fontawesome.com/icons) and use classes like `fa-solid fa-star` |
-
-### About the contact form
-
-This is a **static website** — there is no backend. After client-side validation the form constructs a `mailto:` link and opens the visitor's default email app with the message pre-filled. Nothing is sent to or stored on a server.
+*No dependencies, build configurations, or compilation steps needed.*
 
 ---
 
-## 🔗 Social Links
+## 📬 Contact & Connect
 
-**Username:** `asadokz18`
-
-| Platform | URL |
-| --- | --- |
-| 💼 LinkedIn | <https://linkedin.com/in/asadokz18> |
-| 🐙 GitHub | <https://github.com/asadokz18> |
-| 📘 Facebook | <https://facebook.com/asadokz18> |
-| 📸 Instagram | <https://instagram.com/asadokz18> |
-| ✉️ Email | asadokz18@gmail.com |
-
----
-
-## 🗂️ Projects
-
-| # | Project | Stack | Live Demo |
-| --- | --- | --- | --- |
-| 1 | Practice Portfolio | HTML5, CSS3, JavaScript | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/) |
-| 2 | Hostel Management System *(Final Year Project)* | HTML, CSS, JavaScript, PHP, MySQL | [final-year-project-bice-chi.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
-| 3 | Amazon Home Page Clone | HTML5, CSS3, JavaScript | [amazonhomepageclone-omega.vercel.app](https://amazonhomepageclone-omega.vercel.app/) |
-| 4 | HTML & CSS Practice | HTML5, CSS3 | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/) |
-| 5 | CSS Transform Practice | HTML5, CSS3 | [transform-practice.vercel.app](https://transform-practice.vercel.app/) |
-
----
-
-## 🗺️ Development Journey
-
-| Module | Topic | Status |
-| --- | --- | --- |
-| 1 | Web Designing — HTML5, CSS3 | ✅ Current skill |
-| 2 | Front-End Development — JavaScript | ✅ Current skill |
-| 3 | Modern Front-End — ReactJS | ✅ Current skill |
-| 4 | Back-End App Development — Node.js, Express, MongoDB, PostgreSQL | 🎯 Learning goal |
-| 5 | Mobile App Development — React Native | 🎯 Learning goal |
-
----
-
-## 🔮 Future Improvements
-
-- [ ] Add React, Node.js, and mobile app projects as they are completed
-- [ ] Add GitHub source-code link buttons to each project card
-- [ ] Replace project screenshots with WebP format for faster loading
-- [ ] Add a real contact-form backend (Node.js + Express + nodemailer) once learned
-- [ ] Add multi-language support
+- 💼 **LinkedIn:** [linkedin.com/in/asadokz18](https://linkedin.com/in/asadokz18)
+- 🐙 **GitHub:** [github.com/asadokz18](https://github.com/asadokz18)
+- 💬 **WhatsApp:** [+92 334 8761317](https://wa.me/923348761317)
+- ✉️ **Email:** [asadokz18@gmail.com](mailto:asadokz18@gmail.com)
+- 🌐 **Portfolio:** [asadokz18-portfolio.vercel.app](https://asadokz18-portfolio.vercel.app/)
 
 ---
 
 ## 📜 License
 
-Personal portfolio. All content © Asad Ullah. All rights reserved.
+Personal portfolio and study resources. All rights reserved &copy; Asad Ullah.
