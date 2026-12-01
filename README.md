@@ -8,7 +8,7 @@
 
 A **modern, high-performance personal portfolio** for **Asad Ullah** — Computer Science graduate (BS CS 2022–2026, 3.43 CGPA), Web Developer, and SEO Specialist based in Rawalpindi, Pakistan. 
 
-It highlights real client projects, full-stack applications, development journey, specialized web and SEO services, 10 downloadable study guides, and direct contact channels.
+It highlights real client projects, full-stack applications, development journey, 10 downloadable study guides, and direct contact channels.
 
 Built **entirely with semantic HTML5, modern CSS3, and Vanilla JavaScript** — zero build tools, zero external CSS frameworks, and lightweight performance.
 
@@ -43,21 +43,12 @@ Built **entirely with semantic HTML5, modern CSS3, and Vanilla JavaScript** — 
 - Theme-aware palette (light and dark mode).
 - Auto-pauses with `IntersectionObserver` when off-screen for 0% CPU impact.
 
-### 3. Comprehensive Services
-Six dedicated service offerings focused on client value:
-1. **Web Design & Development** — Custom, mobile-first responsive sites with clean semantic architecture.
-2. **Search Engine Optimization (SEO)** — On-page structure, metadata, content hierarchy, and organic ranking strategy.
-3. **Technical SEO & Core Web Vitals** — Speed diagnostics, LCP/INP/CLS tuning, JSON-LD schema markup, and crawlability.
-4. **Keyword Strategy & Analytics** — Search volume, competitor gap analysis, and Google Search Console / GA4 setup.
-5. **Full-Stack & API Development** — RESTful APIs and database solutions using Node.js, Express, MongoDB, and MySQL.
-6. **Website Audits & Optimization** — Detailed diagnostics identifying mobile bottlenecks, broken links, and speed issues.
-
-### 4. Categorized Projects Showcase
-- 8 featured applications spanning client sites, hackathon solutions, full-stack systems, and front-end builds.
-- Interactive category filter bar: **All · JavaScript · MERN Stack · React Native · PHP, SQL · HTML & CSS**.
+### 3. Categorized Projects Showcase
+- 9 featured applications spanning client sites, hackathon solutions, full-stack systems, career platforms, and front-end builds.
+- Interactive category filter bar: **All · JavaScript · MERN Stack · React Native · PHP, SQL · HTML & CSS · Career Platforms**.
 - **Show More Projects** toggle for clean, uncluttered browsing.
 
-### 5. Dedicated Notes & Resources Page (`notes.html`)
+### 4. Dedicated Notes & Resources Page (`notes.html`)
 - 10 curated computer science and web development PDF study guides.
 - In-browser instant PDF modal viewer (`<dialog>` with fallback).
 - Live keyword search and category filtering with instant counter feedback.
@@ -75,21 +66,22 @@ Six dedicated service offerings focused on client value:
 | # | Project | Stack | Category | Live Demo |
 |---|---|---|---|---|
 | 1 | **Muhammad Tariq** *(Client Project)* | React, Node.js, Express, MongoDB | MERN Stack | [muhdtariqramzan.com](https://muhdtariqramzan.com/) |
-| 2 | **Hackathon SMIT** *(24h Hackathon)* | React, Node.js, Express, MongoDB | MERN Stack | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/) |
-| 3 | **FATA University Hostel System** | React, Node.js, Express, MongoDB | MERN Stack | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/) |
-| 4 | **Hostel Management System** *(Final Year Project)* | PHP, MySQL, JavaScript, CSS3 | PHP, SQL | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
-| 5 | **Practice Portfolio** | HTML5, CSS3, Vanilla JavaScript | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/) |
-| 6 | **Amazon Home Page Clone** | HTML5, CSS3, JavaScript | HTML/CSS | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/) |
-| 7 | **CSS Transform Practice** | HTML5, CSS3 (3D Transforms) | HTML/CSS | [transform-practice.vercel.app](https://transform-practice.vercel.app/) |
-| 8 | **HTML & CSS Practice** | HTML5, CSS3 (Flexbox/Grid) | HTML/CSS | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/) |
+| 2 | **CareerConnect** | Not specified | Career Platforms | [careerconnect-kappa.vercel.app](https://careerconnect-kappa.vercel.app/) |
+| 3 | **Hackathon SMIT** *(24h Hackathon)* | React, Node.js, Express, MongoDB | MERN Stack | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/) |
+| 4 | **FATA University Hostel System** | React, Node.js, Express, MongoDB | MERN Stack | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/) |
+| 5 | **Hostel Management System** *(Final Year Project)* | PHP, MySQL, JavaScript, CSS3 | PHP, SQL | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
+| 6 | **Practice Portfolio** | HTML5, CSS3, Vanilla JavaScript | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/) |
+| 7 | **Amazon Home Page Clone** | HTML5, CSS3, JavaScript | HTML/CSS | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/) |
+| 8 | **CSS Transform Practice** | HTML5, CSS3 (3D Transforms) | HTML/CSS | [transform-practice.vercel.app](https://transform-practice.vercel.app/) |
+| 9 | **HTML & CSS Practice** | HTML5, CSS3 (Flexbox/Grid) | HTML/CSS | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/) |
 
-### 4. Categorized Projects Showcase
+### 3. Categorized Projects Showcase
 
-- 8 featured applications spanning client sites, hackathon solutions, full-stack systems, and front-end builds.
-- Interactive category filter bar: **All · JavaScript · MERN Stack · React Native · PHP, SQL · HTML & CSS**.
+- 9 featured applications spanning client sites, hackathon solutions, full-stack systems, career platforms, and front-end builds.
+- Interactive category filter bar: **All · JavaScript · MERN Stack · React Native · PHP, SQL · HTML & CSS · Career Platforms**.
 - **Show More Projects** toggle for clean, uncluttered browsing.
 
-### 5. Dedicated Notes & Resources Page (`notes.html`)
+### 4. Dedicated Notes & Resources Page (`notes.html`)
 
 - 10 curated computer science and web development PDF study guides.
 - In-browser instant PDF modal viewer (`<dialog>` with fallback).
