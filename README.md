@@ -67,13 +67,14 @@ Built **entirely with semantic HTML5, modern CSS3, and Vanilla JavaScript** — 
 |---|---|---|---|---|
 | 1 | **Muhammad Tariq** *(Client Project)* | React, Node.js, Express, MongoDB | MERN Stack | [muhdtariqramzan.com](https://muhdtariqramzan.com/) |
 | 2 | **CareerConnect** | Not specified | Career Platforms | [careerconnect-kappa.vercel.app](https://careerconnect-kappa.vercel.app/) |
-| 3 | **Hackathon SMIT** *(24h Hackathon)* | React, Node.js, Express, MongoDB | MERN Stack | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/) |
-| 4 | **FATA University Hostel System** | React, Node.js, Express, MongoDB | MERN Stack | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/) |
-| 5 | **Hostel Management System** *(Final Year Project)* | PHP, MySQL, JavaScript, CSS3 | PHP, SQL | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
-| 6 | **Practice Portfolio** | HTML5, CSS3, Vanilla JavaScript | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/) |
-| 7 | **Amazon Home Page Clone** | HTML5, CSS3, JavaScript | HTML/CSS | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/) |
-| 8 | **CSS Transform Practice** | HTML5, CSS3 (3D Transforms) | HTML/CSS | [transform-practice.vercel.app](https://transform-practice.vercel.app/) |
-| 9 | **HTML & CSS Practice** | HTML5, CSS3 (Flexbox/Grid) | HTML/CSS | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/) |
+| 3 | **CVCraft** | React, Node.js, Express, MongoDB | MERN Stack | [cvcraft-asad.vercel.app](https://cvcraft-asad.vercel.app/) |
+| 4 | **Hackathon SMIT** *(24h Hackathon)* | React, Node.js, Express, MongoDB | MERN Stack | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/) |
+| 5 | **FATA University Hostel System** | React, Node.js, Express, MongoDB | MERN Stack | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/) |
+| 6 | **Hostel Management System** *(Final Year Project)* | PHP, MySQL, JavaScript, CSS3 | PHP, SQL | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
+| 7 | **Practice Portfolio** | HTML5, CSS3, Vanilla JavaScript | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/) |
+| 8 | **Amazon Home Page Clone** | HTML5, CSS3, JavaScript | HTML/CSS | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/) |
+| 9 | **CSS Transform Practice** | HTML5, CSS3 (3D Transforms) | HTML/CSS | [transform-practice.vercel.app](https://transform-practice.vercel.app/) |
+| 10 | **HTML & CSS Practice** | HTML5, CSS3 (Flexbox/Grid) | HTML/CSS | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/) |
 
 ### 3. Categorized Projects Showcase
 
@@ -131,13 +132,14 @@ Built **entirely with semantic HTML5, modern CSS3, and Vanilla JavaScript** — 
 | #   | Project                                             | Stack                            | Category             | Live Demo                                                                        |
 | --- | --------------------------------------------------- | -------------------------------- | -------------------- | -------------------------------------------------------------------------------- |
 | 1   | **Muhammad Tariq** _(Client Project)_               | React, Node.js, Express, MongoDB | MERN Stack           | [muhdtariqramzan.com](https://muhdtariqramzan.com/)                              |
-| 2   | **Hackathon SMIT** _(24h Hackathon)_                | React, Node.js, Express, MongoDB | MERN Stack           | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/)   |
-| 3   | **FATA University Hostel System**                   | React, Node.js, Express, MongoDB | MERN Stack           | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/)                |
-| 4   | **Hostel Management System** _(Final Year Project)_ | PHP, MySQL, JavaScript, CSS3     | PHP, SQL             | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
-| 5   | **Practice Portfolio**                              | HTML5, CSS3, Vanilla JavaScript  | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/)            |
-| 6   | **Amazon Home Page Clone**                          | HTML5, CSS3, JavaScript          | HTML/CSS             | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/)  |
-| 7   | **CSS Transform Practice**                          | HTML5, CSS3 (3D Transforms)      | HTML/CSS             | [transform-practice.vercel.app](https://transform-practice.vercel.app/)          |
-| 8   | **HTML & CSS Practice**                             | HTML5, CSS3 (Flexbox/Grid)       | HTML/CSS             | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/)            |
+| 2   | **CVCraft**                                         | React, Node.js, Express, MongoDB | MERN Stack           | [cvcraft-asad.vercel.app](https://cvcraft-asad.vercel.app/)                      |
+| 3   | **Hackathon SMIT** _(24h Hackathon)_                | React, Node.js, Express, MongoDB | MERN Stack           | [hackathon-smit.vercel.app](https://hackathon-smit-frontend-eight.vercel.app/)   |
+| 4   | **FATA University Hostel System**                   | React, Node.js, Express, MongoDB | MERN Stack           | [fata-uni-hostel.vercel.app](https://fata-uni-hostel.vercel.app/)                |
+| 5   | **Hostel Management System** _(Final Year Project)_ | PHP, MySQL, JavaScript, CSS3     | PHP, SQL             | [final-year-project.vercel.app](https://final-year-project-bice-chi.vercel.app/) |
+| 6   | **Practice Portfolio**                              | HTML5, CSS3, Vanilla JavaScript  | JavaScript, HTML/CSS | [asadokz-portfolio.vercel.app](https://asadokz-portfolio.vercel.app/)            |
+| 7   | **Amazon Home Page Clone**                          | HTML5, CSS3, JavaScript          | HTML/CSS             | [amazonhomepageclone.vercel.app](https://amazonhomepageclone-omega.vercel.app/)  |
+| 8   | **CSS Transform Practice**                          | HTML5, CSS3 (3D Transforms)      | HTML/CSS             | [transform-practice.vercel.app](https://transform-practice.vercel.app/)          |
+| 9   | **HTML & CSS Practice**                             | HTML5, CSS3 (Flexbox/Grid)       | HTML/CSS             | [mypracticeproject.vercel.app](https://mypracticeproject.vercel.app/)            |
 
 ---
 
