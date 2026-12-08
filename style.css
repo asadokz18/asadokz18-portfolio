@@ -308,11 +308,6 @@ textarea,
   font-size: 0.95rem;
 }
 
-/* Icon motion inside buttons */
-.btn:hover .fa-download {
-  animation: nudgeDown 0.7s ease infinite;
-}
-
 .btn:hover .fa-paper-plane {
   transform: translate(4px, -3px) rotate(8deg);
 }
@@ -1555,18 +1550,6 @@ textarea,
   }
 }
 
-@keyframes nudgeDown {
-
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(3px);
-  }
-}
-
 @keyframes pop {
 
   0%,
@@ -1806,8 +1789,7 @@ textarea,
   .hero::before,
   .hero::after,
   .status-indicator::after,
-  .cursor,
-  .btn:hover .fa-download {
+  .cursor {
     animation: none !important;
   }
 
